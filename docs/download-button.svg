@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-labelledby="title">
+  <title id="title">Download PDF</title>
+  <defs><clipPath id="rounded"><rect width="960" height="132" rx="14"/></clipPath></defs>
+  <g clip-path="url(#rounded)">
+    <rect width="960" height="132" fill="#2563EB"/>
+    <path d="M0 0h660v132H0z" fill="#555"/>
+    <path d="M660 0h2v132h-2z" fill="#fff" opacity=".18"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 44v30m-12-12 12 12 12-12M160 78v10h40V78"/>
+  </g>
+  <g fill="#fff" font-family="Verdana, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="380" y="83" font-size="46" letter-spacing="4">DOWNLOAD</text>
+    <text x="810" y="83" font-size="46" letter-spacing="4">PDF</text>
+  </g>
+</svg>
